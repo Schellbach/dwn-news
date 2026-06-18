@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://dwn.news/schemas/news/vote",
+  "title": "Vote",
+  "type": "object",
+  "required": ["direction"],
+  "additionalProperties": false,
+  "properties": {
+    "direction": { "type": "string", "enum": ["up"] }
+  }
+}

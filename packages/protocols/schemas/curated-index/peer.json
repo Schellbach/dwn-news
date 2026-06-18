@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://dwn.news/schemas/curated-index/peer",
+  "title": "CuratorPeer",
+  "type": "object",
+  "required": ["did"],
+  "additionalProperties": false,
+  "properties": {
+    "did": { "type": "string", "pattern": "^did:" },
+    "label": { "type": "string", "maxLength": 100 },
+    "topics": { "type": "array", "items": { "type": "string" } },
+    "trust": { "type": "number", "minimum": 0, "maximum": 1 }
+  }
+}

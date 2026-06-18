@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://dwn.news/schemas/curated-index/submission",
+  "title": "CuratorSubmission",
+  "type": "object",
+  "required": ["postUri", "submittedBy", "submittedAt"],
+  "additionalProperties": false,
+  "properties": {
+    "postUri": { "type": "string", "maxLength": 512 },
+    "submittedBy": { "type": "string", "pattern": "^did:" },
+    "submittedAt": { "type": "string", "format": "date-time" }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "dwn-news",
+  "private": true,
+  "version": "0.1.0",
+  "description": "DWN News — a decentralized, user-owned Hacker News built on Enbox DWNs with a tri-agent discovery system (Voyager / Hermes / OpenClaw)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "bun run --cwd apps/web dev",
+    "build:web": "bun run --cwd apps/web build",
+    "relay:up": "bun run --cwd apps/relay start",
+    "agent:voyager": "bun run --cwd packages/agents voyager",
+    "agent:hermes": "bun run --cwd packages/agents hermes",
+    "agent:openclaw": "bun run --cwd packages/agents openclaw",
+    "agents:all": "bun run --cwd packages/agents all",
+    "seed": "bun run --cwd packages/agents seed",
+    "typecheck": "bun run --cwd packages/protocols typecheck && bun run --cwd packages/core typecheck && bun run --cwd packages/agents typecheck && bun run --cwd apps/web typecheck"
+  },
+  "engines": {
+    "bun": ">=1.1.0"
+  }
+}

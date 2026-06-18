@@ -1,0 +1,18 @@
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+
+# Local agent + identity state (DO NOT COMMIT — contains identity vaults)
+.data/
+DATA/
+*.vault
+.env
+.env.local
+
+# Next.js
+apps/web/.next/
+apps/web/next-env.d.ts
+apps/web/out/
+*.tsbuildinfo

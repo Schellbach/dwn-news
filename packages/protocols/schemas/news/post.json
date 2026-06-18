@@ -1,0 +1,20 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://dwn.news/schemas/news/post",
+  "title": "Post",
+  "type": "object",
+  "required": ["title", "kind"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "url": { "type": "string", "format": "uri", "maxLength": 2048 },
+    "text": { "type": "string", "maxLength": 40000 },
+    "kind": { "type": "string", "enum": ["story", "ask", "show"] },
+    "topics": {
+      "type": "array",
+      "maxItems": 8,
+      "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,31}$" }
+    },
+    "domain": { "type": "string", "maxLength": 253 }
+  }
+}
