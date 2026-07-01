@@ -1,5 +1,7 @@
 # DWN News
 
+Simulated Demo: https://courageous-pastelito-d3243c.netlify.app
+
 A decentralized, **user-owned Hacker News** built on the [Enbox](https://github.com/enboxorg) stack.
 Every post, comment, vote, and profile lives in its author's personal **Decentralized Web Node (DWN)** —
 no central database, no platform lock-in. The hard problem of a sovereign HN is *global discovery*
